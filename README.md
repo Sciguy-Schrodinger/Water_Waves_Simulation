@@ -36,5 +36,7 @@ run
 ## Controls
 
 Input	| Action
+
 Left click	| Spawn an expanding ripple ring at the mouse position
+
 Window close	| Exit
