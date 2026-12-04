@@ -28,9 +28,12 @@ A real-time water simulation in OpenGL/C++ featuring animated background waves, 
 bash
 sudo apt install g++ libgl1-mesa-dev libglew-dev libglfw3-dev libglm-dev
 
+## Compile
+
 g++ Water_Waves.cpp -lGL -lGLEW -lglfw -o water
 
-run
+## Run
+
 ./water
 
 ## Controls
